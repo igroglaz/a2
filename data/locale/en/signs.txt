@@ -1,0 +1,6 @@
+[80085] Monument to the Great Mages Zidane and ikacnep
+In memory of Zidane and ikacnep, who set out to restore the ancient knowledge left behind by the creators of this world.
+The first entries in the chronicle of their labors are dated January 12, 2026, spanning over 1.7 million lines. Before a year had passed, more than four thousand new entries had been added to the chronicle.
+Originally, the masters intended to restore only the part of the ancient mechanisms that governed the world unseen by its inhabitants. Yet in the course of their studies, it came to light that hidden within the depths of those mechanisms lay a nearly complete copy of another part, left unused for many years. And so the masters resolved to restore it as well.
+Thus, line by line, the 1998 knowledge of the masters of Nival was recreated in C++.
+From this day forth, the inner workings of this world are no longer a mystery locked behind seven seals. Present and future masters of Sarnaut now have the power to mend the mistakes of the past, refine the legacy of their predecessors, and bring something of their own into the world.
