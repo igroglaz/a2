@@ -1,34 +1,25 @@
 = Хэт Тангара =
 
-https://tangar.info/allods2
-
-Исходники:
-https://github.com/igroglaz/a2mgr
-https://github.com/igroglaz/srvmgr
-https://github.com/igroglaz/redhat
+https://rom2.ru
 
 ГЕЙМДИЗАЙН:
 igroglaz (Tangar Ag)
 
 ПРОГРАММИРОВАНИЕ:
+ikacnep
+Zidane
+
+Отдельная благодарность:
 exc!ton
 ZZYZX
-igroglaz (Tangar Ag)
-ikacnep
+Nikolai
+Archo
 serg.bloim
 WarBeginner
-Zidane
 Kobik
 Zhuxus (not to be confused with Zhuxor)
 Zhuxor (not to be confused with Zhuxus)
 Giperborey
-
-ДИЗАЙН КАРТ:
-igroglaz (Tangar Ag)
-Nikolai
-Archo
-
-Отдельная благодарность 
 Anotomix
 ILIUS
 Chariot

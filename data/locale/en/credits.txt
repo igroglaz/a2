@@ -2,33 +2,24 @@
 
 https://rom2.ru
 
-Source files:
-https://github.com/igroglaz/a2mgr
-https://github.com/igroglaz/srvmgr
-https://github.com/igroglaz/redhat
-
 GAMEDESIGN:
 igroglaz (Tangar Ag)
 
 PROGRAMMING:
+ikacnep
+Zidane
+
+SPECIAL THANKS:
 exc!ton
 ZZYZX
-igroglaz (Tangar Ag)
-ikacnep
+Nikolai
+Archo
 serg.bloim
 WarBeginner
-Zidane
 Kobik
 Zhuxus (not to be confused with Zhuxor)
 Zhuxor (not to be confused with Zhuxus)
 Giperborey
-
-MAP DESIGN:
-igroglaz (Tangar Ag)
-Nikolai
-Archo
-
-SPECIAL THANKS
 Anotomix
 ILIUS
 Chariot
