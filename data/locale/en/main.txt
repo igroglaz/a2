@@ -361,7 +361,7 @@ Girl
 Girl
 Guard
 Sleeping man
-Updating file
+Updating file (if it gets stuck, press Esc)
 %d%% complete
 Name:
 Clan:
