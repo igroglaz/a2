@@ -1,0 +1,66 @@
+# Settings window UI strings (UTF-8)
+
+title=Settings
+tab_video=Video
+tab_gameplay=Gameplay
+tab_audio=Audio
+tab_allods1=Allods 1
+tab_system=System
+
+# Video tab
+resolution=Resolution
+res_auto=Auto (Desktop)
+res_custom=Custom
+windowed=Windowed mode
+presenter=Video presenter
+max_fps=Max FPS
+fps_unlimited=Unlimited
+show_fps=Show FPS
+show_clock=Show clock
+graphics=Graphics
+map_edge=Map edge overscroll
+
+# Gameplay tab
+scroll_speed=Scroll speed
+rclick_deselect=Right-click deselect
+alt_chat=Chat type prefixes
+
+# Audio tab
+random_tracks=Random tracks
+
+# Allods 1 tab
+a1_preset=Allods 1 style preset (a1_style)
+a1_hint=Click any category to cycle: Auto / On / Off
+a1_cursors=Cursors
+a1_interface=Interface
+a1_windows=Windows
+a1_menu=Main menu
+a1_terrain=Terrain
+a1_heal=Heal icon
+a1_sfx=SFX
+a1_music_intro=Menu music
+a1_music_game=Game music
+state_auto=Auto
+state_on=On
+state_off=Off
+music_a2=A2
+music_a1=A1
+music_mix=Mix
+
+# System tab
+language=Language
+lang_auto=Auto
+lang_en=English
+lang_ru=Russian
+autoupdate=Auto-update on launch
+screenshots_dir=Screenshots subfolder
+separate_logs=Separate logs
+menus_lobby=Menus & Lobby
+menu_medallions=Main menu medallions
+stats_levels=Stats-based server levels
+config_file=Config file: settings.conf
+
+# Footer
+restart_now=Restart Now
+restart_required=Restart required to apply some changes
+cli_override=Some options are overridden by CLI flags

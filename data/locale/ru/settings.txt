@@ -1,0 +1,66 @@
+# Строки окна настроек (UTF-8)
+
+title=Настройки
+tab_video=Видео
+tab_gameplay=Игра
+tab_audio=Звук
+tab_allods1=Аллоды 1
+tab_system=Система
+
+# Вкладка Видео
+resolution=Разрешение
+res_auto=Авто (экран)
+res_custom=Свое
+windowed=Оконный режим
+presenter=Видеорежим
+max_fps=Макс. FPS
+fps_unlimited=Без лимита
+show_fps=Показывать FPS
+show_clock=Показывать время
+graphics=Графика
+map_edge=Прокрутка за край карты
+
+# Вкладка Игра
+scroll_speed=Скорость прокрутки
+rclick_deselect=ПКМ снимает выделение
+alt_chat=Префиксы чата
+
+# Вкладка Звук
+random_tracks=Случайный порядок
+
+# Вкладка Аллоды 1
+a1_preset=Стиль Аллодов 1 (общий)
+a1_hint=Нажмите на пункт: Авто / Вкл / Выкл
+a1_cursors=Курсоры
+a1_interface=Интерфейс
+a1_windows=Окна и диалоги
+a1_menu=Главное меню
+a1_terrain=Тайлы земли
+a1_heal=Иконка лечения
+a1_sfx=Звуковые эффекты
+a1_music_intro=Музыка меню
+a1_music_game=Музыка в игре
+state_auto=Авто
+state_on=Вкл
+state_off=Выкл
+music_a2=A2
+music_a1=A1
+music_mix=Микс
+
+# Вкладка Система
+language=Язык
+lang_auto=Авто
+lang_en=English
+lang_ru=Русский
+autoupdate=Автообновление
+screenshots_dir=Папка скриншотов
+separate_logs=Раздельные логи
+menus_lobby=Меню и лобби
+menu_medallions=Медальоны героев в меню
+stats_levels=Уровни серверов по статам
+config_file=Файл настроек: settings.conf
+
+# Нижняя панель
+restart_now=Перезапуск
+restart_required=Некоторые изменения требуют перезапуска
+cli_override=Часть опций задана ключами запуска (CLI)
