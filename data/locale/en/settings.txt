@@ -24,6 +24,7 @@ map_edge=Map edge overscroll
 scroll_speed=Scroll speed
 rclick_deselect=Right-click deselect
 alt_chat=Chat type prefixes
+mission_dialogs=Mission dialogs
 
 # Audio tab
 random_tracks=Random tracks

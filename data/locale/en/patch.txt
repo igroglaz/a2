@@ -239,3 +239,8 @@ Sandbox
 Play
 Authors
 Quit
+Co-op campaign
+campaign_a2.res is required to play Co-op Campaign.
+Please download it from:
+No missions unlocked
+Visit the Inn to unlock missions. Press ESC or right-click to return.

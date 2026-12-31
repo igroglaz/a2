@@ -24,6 +24,7 @@ map_edge=Прокрутка за край карты
 scroll_speed=Скорость прокрутки
 rclick_deselect=ПКМ снимает выделение
 alt_chat=Префиксы чата
+mission_dialogs=Диалоги в миссиях
 
 # Вкладка Звук
 random_tracks=Случайный порядок
