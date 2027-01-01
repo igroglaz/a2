@@ -182,3 +182,7 @@ The capital of the Yases Allod. Here you can listen to the latest news and gossi
 The Druids Camp
 #description3
 The mysterious camp of the Druids. Stop by the Inn for the latest news or shop for rare goods with the local merchant.
+#town1
+Plagat
+#description1
+The town of Plagat on the Allod of Umoir. Visit the Inn for news and the Shop for supplies.

@@ -4,3 +4,22 @@ The first entries in the chronicle of their labors are dated January 12, 2026, s
 Originally, the masters intended to restore only the part of the ancient mechanisms that governed the world unseen by its inhabitants. Yet in the course of their studies, it came to light that hidden within the depths of those mechanisms lay a nearly complete copy of another part, left unused for many years. And so the masters resolved to restore it as well.
 Thus, line by line, the 1998 knowledge of the masters of Nival was recreated in C++.
 From this day forth, the inner workings of this world are no longer a mystery locked behind seven seals. Present and future masters of Sarnaut now have the power to mend the mistakes of the past, refine the legacy of their predecessors, and bring something of their own into the world.
+
+[80100] Co-op Campaign Guide
+Welcome to the Co-op Campaign!
+Visit the Inn to talk to visitors, unlock missions, and hire mercenaries (any player may interact).
+Visit the Church (or press ESC -> Start Mission) to open the World Map, pick a mission, or fast-travel between unlocked towns.
+Only the main player can launch or complete a mission; other players can suggest missions from the World Map.
+Campaign progress and characters are saved automatically while in town.
+
+During a mission:
+  ESC -> Victory! (or #victory) - Complete mission once objectives are met (main player)
+  #abandon                      - Abandon mission and roll back to last checkpoint (main player)
+  ESC -> Make camp              - Safely leave the game (progress in a mission is kept if you reconnect)
+
+To restart from scratch:
+  #startnewcampaign             - Archive the current campaign and start a fresh one (main player or admin; repeat to confirm)
+
+[80101] Path to the Ancient Woods
+Halt! Whoever you are, you shall not pass into the Ancient Woods without the Druids' permission.
+The Druids do not trust strangers. Prove yourself worthy in the Ancient Forest and earn Saken-Maye's trust to open this path.

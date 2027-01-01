@@ -240,7 +240,7 @@ Play
 Authors
 Quit
 Co-op campaign
-campaign_a2.res is required to play Co-op Campaign.
-Please download it from:
+Original Allods 2 .res files are required to play Co-op Campaign:
+Copy them from your Allods 2 / Rage of Mages II folder into the game directory.
 No missions unlocked
 Visit the Inn to unlock missions. Press ESC or right-click to return.
