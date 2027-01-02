@@ -3,6 +3,7 @@
 title=Настройки
 tab_video=Видео
 tab_gameplay=Игра
+tab_controls=Клавиши
 tab_audio=Звук
 tab_allods1=Аллоды 1
 tab_system=Система
@@ -60,6 +61,62 @@ menus_lobby=Меню и лобби
 menu_medallions=Медальоны героев в меню
 stats_levels=Уровни серверов по статам
 config_file=Файл настроек: settings.conf
+
+# Вкладка Управление
+keys_action=Действие
+keys_primary=Основная
+keys_secondary=Вторая
+keys_change=Изменить
+keys_unbind=Очистить
+keys_default=Сброс
+keys_reset_all=Сбросить все
+keys_hint=Клик - назначить, ПКМ или Del - очистить
+keys_press_key=Нажмите...
+keys_capture=Нажмите клавишу для "%s" (Esc - отмена)
+keys_moved=%s больше не назначена на "%s"
+keys_reserved_digits=Цифры выбирают отряды, нажмите другую клавишу
+keys_unbindable=Эту клавишу нельзя назначить, нажмите другую
+
+# Вкладка Управление: действия
+key_help=Помощь
+key_save_game=Сохранить игру / Задания
+key_diplomacy=Дипломатия / Загрузить игру
+key_speed_up=Увеличить скорость игры
+key_speed_down=Уменьшить скорость игры
+key_pause=Пауза
+key_order_attack=Приказ: атаковать
+key_order_move=Приказ: идти
+key_order_swarm=Приказ: идти и атаковать
+key_order_defend=Приказ: защищать
+key_order_guard=Приказ: охранять
+key_order_stand=Приказ: стоять на месте
+key_order_retreat=Приказ: отступить
+key_order_cast=Приказ: колдовать
+key_order_stop=Приказ: не атаковать
+key_order_pickup=Приказ: собрать все мешки
+key_toggle_inventory=Инвентарь
+key_toggle_spellbook=Книга заклинаний
+key_toggle_panels=Инвентарь и книга
+key_respawn=Воскрешение
+key_select_all=Выделить всех
+key_quest_log=Журнал заданий
+key_hurt_self=Ранить себя
+key_open_chat=Чат
+key_clear_messages=Очистить сообщения
+key_scroll_left=Прокрутка карты влево
+key_scroll_right=Прокрутка карты вправо
+key_scroll_up=Прокрутка карты вверх
+key_scroll_down=Прокрутка карты вниз
+key_cycle_formation=Сменить построение
+key_cycle_retreat=Сменить режим отступления
+key_cycle_autocast=Сменить уровень автокаста
+key_toggle_health=Показывать здоровье
+key_toggle_flying_hp=Показывать урон
+key_toggle_clan_names=Показывать имена и кланы
+key_toggle_day_night=Смена дня и ночи
+key_toggle_smoothing=Сглаживание
+key_toggle_msg_colors=Цвета сообщений
+key_toggle_net_stats=Сетевая статистика
 
 # Нижняя панель
 restart_now=Перезапуск

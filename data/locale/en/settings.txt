@@ -3,6 +3,7 @@
 title=Settings
 tab_video=Video
 tab_gameplay=Gameplay
+tab_controls=Controls
 tab_audio=Audio
 tab_allods1=Allods 1
 tab_system=System
@@ -60,6 +61,62 @@ menus_lobby=Menus & Lobby
 menu_medallions=Main menu medallions
 stats_levels=Stats-based server levels
 config_file=Config file: settings.conf
+
+# Controls tab
+keys_action=Action
+keys_primary=Key
+keys_secondary=Alternate
+keys_change=Change
+keys_unbind=Unbind
+keys_default=Default
+keys_reset_all=Reset all
+keys_hint=Click a key to change it, right-click or Del to unbind
+keys_press_key=Press a key
+keys_capture=Press a key for "%s" (Esc to cancel)
+keys_moved=%s was taken from "%s"
+keys_reserved_digits=Number keys select unit groups, press another key
+keys_unbindable=This key can't be used, press another key
+
+# Controls tab: action names
+key_help=Help
+key_save_game=Save game / Quest objectives
+key_diplomacy=Diplomacy / Load game
+key_speed_up=Increase game speed
+key_speed_down=Decrease game speed
+key_pause=Pause
+key_order_attack=Order: attack
+key_order_move=Order: move
+key_order_swarm=Order: move and attack
+key_order_defend=Order: defend
+key_order_guard=Order: guard
+key_order_stand=Order: stand ground
+key_order_retreat=Order: retreat
+key_order_cast=Order: cast spell
+key_order_stop=Order: do not attack
+key_order_pickup=Order: pick up all sacks
+key_toggle_inventory=Inventory
+key_toggle_spellbook=Spellbook
+key_toggle_panels=Inventory and spellbook
+key_respawn=Respawn
+key_select_all=Select all units
+key_quest_log=Quest log
+key_hurt_self=Hurt self
+key_open_chat=Chat
+key_clear_messages=Clear messages
+key_scroll_left=Scroll map left
+key_scroll_right=Scroll map right
+key_scroll_up=Scroll map up
+key_scroll_down=Scroll map down
+key_cycle_formation=Change formation
+key_cycle_retreat=Change auto-retreat mode
+key_cycle_autocast=Change autocast level
+key_toggle_health=Show health
+key_toggle_flying_hp=Show flying damage
+key_toggle_clan_names=Show names and clans
+key_toggle_day_night=Day/night changes
+key_toggle_smoothing=Smoothing
+key_toggle_msg_colors=Message colors
+key_toggle_net_stats=Network statistics
 
 # Footer
 restart_now=Restart Now
